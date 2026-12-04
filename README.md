@@ -33,7 +33,7 @@ I spent nine years as an Army officer, ultimately commanding a 60-person Special
 
 I also worked in product growth at Amplitude and early-stage venture capital at Moonshots Capital.
 
-I studied human geography and computer science at West Point, earned my MBA at UC Berkeley Haas, and pursued graduate studies in robotics and controls engineering at Berkeley. Go Bears!
+I studied human geography and computer science at West Point, earned my MBA at UC Berkeley Haas, and pursued graduate studies in robotics and controls engineering at Berkeley (Go Bears!).
 
 ## Technical interests
 
