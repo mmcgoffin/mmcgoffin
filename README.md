@@ -1,6 +1,6 @@
 # Hello.
 
-I'm Matt McGoffin, a field CTO at Microsoft, founder of Latent Trace, and former Army special operations officer. I build intelligent systems that help people make better decisions and act on them.
+I'm Matt McGoffin, a Field CTO at Microsoft, founder of Latent Trace, and former Army special operations officer. I build intelligent systems that help people make better decisions and act on them.
 
 My work spans applied AI, agent architectures, knowledge graphs, open-source intelligence, enterprise technology strategy, and product development.
 
