@@ -29,7 +29,7 @@ Our research supports national and regional investigative newsrooms. We publish 
 
 Before Microsoft, I led generative AI solutions and AI product development at JPMorgan Chase. I shipped the multi-agent framework that seeded the bank's central AI SDK, reducing development setup time by 75%, and an enterprise search product that reduced research time from 15 minutes to 30 seconds.
 
-I spent nine years as an Army officer, ultimately commanding a 60-person Special Forces intelligence detachment advancing missions across more than 20 countries. We accelerated collection and targeting cycles by redesigning intelligence fusion workflows, reducing decision latency from five days to five hours.
+I spent nine years as an Army officer, ultimately commanding a 60-person Special Forces intelligence detachment advancing missions across more than 20 countries. We accelerated collection and targeting throughput by redesigning intelligence fusion workflows, reducing decision cycle time from five days to five hours.
 
 I also worked in product growth at Amplitude and early-stage venture capital at Moonshots Capital.
 
