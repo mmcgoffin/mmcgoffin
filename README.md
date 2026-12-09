@@ -1,8 +1,8 @@
 # Salutations
 
-I'm Matt - a Field CTO at Microsoft. Founder of [Latent Trace](https://latentrace.org/). Former Army special operations officer.
+Field CTO at Microsoft. Founder of [Latent Trace](https://latentrace.org/). Former Army special operations officer.
 
-I set enterprise strategy and ship code. Across finance, defense, and journalism, I build AI systems that help teams decide faster and act on evidence.
+I'm Matt. I set enterprise strategy and ship code. Across finance, defense, and journalism, I build AI systems that help teams decide faster and act on evidence.
 
 [LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Latent Trace](https://latentrace.org/) · [Open-source toolkit](https://github.com/latentrace/toolkit)
 
