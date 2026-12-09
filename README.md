@@ -1,28 +1,28 @@
-# Matt McGoffin
+# Hello
 
-Field CTO at Microsoft. Founder of [Latent Trace](https://latentrace.org/). Former Army special operations officer.
+I'm Matt. I lead enterprise strategy, build software, and turn emerging technology into operational capability.
 
-I set enterprise strategy and ship code. Across finance, defense, and journalism, I build AI systems that help teams decide faster and act on evidence.
+Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://latentrace.org/). Previously, I built AI systems on Wall Street and led forward-deployed intelligence teams in Army special operations.
 
-[LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Latent Trace](https://latentrace.org/) · [Open-source toolkit](https://github.com/latentrace/toolkit)
+[LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Open-source toolkit](https://github.com/latentrace/toolkit) · [Public records skill (skills.sh)](https://www.skills.sh/latentrace/follow-the-money/find-public-records)
 
 ## Now
 
-- **Microsoft.** Set AI, data, cloud, and security strategy across nine major U.S. insurers. Build forward-deployed engagements to take enterprise AI into production, and ship agent tools that scale across teams.
-- **Latent Trace.** Founded a nonprofit supporting national and regional newsrooms. We combine deterministic software, knowledge graphs, entity resolution, and AI agents to connect public records across languages and jurisdictions. Every claim links to its source. We publish our [methods](https://latentrace.org/operating-model), [audits](https://latentrace.org/ledger), and software openly.
+- **Microsoft.** Lead AI, data, cloud, and security strategy across nine major U.S. insurers. Develop forward-deployed engineering engagements, bring enterprise AI into production, and build reusable agent tooling.
+- **Latent Trace.** Founded a nonprofit that builds investigative technology for national and regional newsrooms. We combine deterministic software, knowledge graphs, entity resolution, and AI agents to connect public records across languages and jurisdictions. Every claim traces back to evidence. We publish our [methods](https://latentrace.org/operating-model), [audits](https://latentrace.org/ledger), and software openly.
 
 ## Open source
 
-- **[Latent Trace Toolkit](https://github.com/latentrace/toolkit).** Research skills, 200+ public-records sources, agent guardrails, and FollowTheMoney graph tools for Claude, Codex, and Gemini.
-- **[Silent Whisper](https://github.com/m-j-mcg/owsm-stt).** Local, GPU-accelerated dictation for Windows built on ESPnet's Open Whisper-Style Model. System-wide, private, and free of cloud APIs or subscriptions.
+- **[Latent Trace Toolkit](https://github.com/latentrace/toolkit).** An open-source investigative toolkit with 200+ public-record sources, reusable research skills, agent guardrails, and FollowTheMoney graph tooling. Built for Claude Code, Codex, and Google Antigravity.
+- **[Silent Whisper](https://github.com/m-j-mcg/owsm-stt).** GPU-accelerated, system-wide dictation for Windows, built on ESPnet's Open Whisper-Style Model. Runs entirely on-device. No cloud APIs, subscriptions, or data leaving your machine.
 
-## Track record
+## Previously
 
-- **JPMorgan Chase.** Led AI product and engineering. Shipped the multi-agent framework behind the bank's central AI SDK (75% faster setup) and enterprise search that cut research from 15 minutes to 30 seconds.
-- **U.S. Army.** Nine years as an officer. Commanded a 60-person Special Forces intelligence detachment across 20+ countries and rebuilt how the unit fused intelligence, cutting decision time from five days to five hours.
-- **Earlier.** Product growth at Amplitude. Early-stage venture capital at Moonshots Capital.
-- **Education.** West Point (human geography and computer science), UC Berkeley Haas (MBA), and Berkeley graduate studies in robotics and controls (Go Bears!).
+- **JPMorgan Chase.** Led generative AI product and engineering. Shipped the multi-agent framework that laid the foundation for the bank's AI SDK, reducing agent setup time by 75%, and enterprise search that cut research from 15 minutes to 30 seconds.
+- **U.S. Army.** Nine years as an officer. Led a 60-person special operations intelligence organization spanning 20+ countries. Rebuilt its intelligence fusion capability, compressing decision cycles from five days to five hours.
+- **Earlier.** Product growth at Amplitude and early-stage venture capital at Moonshots Capital.
+- **Education.** West Point (human geography and computer science), UC Berkeley Haas (MBA), and graduate coursework in robotics and controls at Berkeley. Go Bears.
 
 ---
 
-Off the clock: scuba diving, music, and getting off-grid with the dogs.
+Away from the keyboard: scuba diving, music, and getting off-grid with the dogs.
