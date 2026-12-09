@@ -1,6 +1,6 @@
-# Hello
+# Salutations
 
-I'm Matt - Field CTO at Microsoft. Founder of [Latent Trace](https://latentrace.org/). Former Army special operations officer.
+I'm Matt - a Field CTO at Microsoft. Founder of [Latent Trace](https://latentrace.org/). Former Army special operations officer.
 
 I set enterprise strategy and ship code. Across finance, defense, and journalism, I build AI systems that help teams decide faster and act on evidence.
 
