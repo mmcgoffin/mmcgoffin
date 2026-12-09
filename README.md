@@ -1,48 +1,28 @@
-# Hello.
+# Hello
 
-I'm Matt McGoffin, a Field CTO at Microsoft, founder of Latent Trace, and former Army special operations officer. I build intelligent systems that help people make better decisions and act on them.
+I'm Matt - Field CTO at Microsoft. Founder of [Latent Trace](https://latentrace.org/). Former Army special operations officer.
 
-My work spans applied AI, agent architectures, knowledge graphs, open source intelligence, enterprise technology strategy, and product development.
+I set enterprise strategy and ship code. Across finance, defense, and journalism, I build AI systems that help teams decide faster and act on evidence.
 
-[LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Latent Trace](https://latentrace.org/) · [Open source toolkit](https://github.com/latentrace/toolkit)
+[LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Latent Trace](https://latentrace.org/) · [Open-source toolkit](https://github.com/latentrace/toolkit)
 
-## At Microsoft
+## Now
 
-- Lead technology strategy across nine major U.S. insurers, spanning AI, data, cloud, and security.
-- Build forward-deployed engineering engagements that bring enterprise AI from concept to production.
-- Develop agentic tools and reusable technical capabilities that scale across enterprise teams.
+- **Microsoft.** Set AI, data, cloud, and security strategy across nine major U.S. insurers. Build forward-deployed engagements to take enterprise AI into production, and ship agent tools that scale across teams.
+- **Latent Trace.** Founded a nonprofit supporting national and regional newsrooms. We combine deterministic software, knowledge graphs, entity resolution, and AI agents to connect public records across languages and jurisdictions. Every claim links to its source. We publish our [methods](https://latentrace.org/operating-model), [audits](https://latentrace.org/ledger), and software openly.
 
-## Latent Trace
+## Open source
 
-I founded [Latent Trace](https://latentrace.org/) to advance public accountability and democratic agency through open-source intelligence and AI.
+- **[Latent Trace Toolkit](https://github.com/latentrace/toolkit).** Research skills, 200+ public-records sources, agent guardrails, and FollowTheMoney graph tools for Claude, Codex, and Gemini.
+- **[Silent Whisper](https://github.com/m-j-mcg/owsm-stt).** Local, GPU-accelerated dictation for Windows built on ESPnet's Open Whisper-Style Model. System-wide, private, and free of cloud APIs or subscriptions.
 
-I build investigative systems that connect public records across languages, jurisdictions, and institutions. The architecture combines deterministic software, knowledge graphs, entity resolution, and AI agents, with source-linked claims as its foundation.
+## Track record
 
-Our research supports national and regional investigative newsrooms. We publish our [methods](https://latentrace.org/operating-model), [audits](https://latentrace.org/ledger), and software openly.
+- **JPMorgan Chase.** Led AI product and engineering. Shipped the multi-agent framework behind the bank's central AI SDK (75% faster setup) and enterprise search that cut research from 15 minutes to 30 seconds.
+- **U.S. Army.** Nine years as an officer. Commanded a 60-person Special Forces intelligence detachment across 20+ countries and rebuilt how the unit fused intelligence, cutting decision time from five days to five hours.
+- **Earlier.** Product growth at Amplitude. Early-stage venture capital at Moonshots Capital.
+- **Education.** West Point (human geography and computer science), UC Berkeley Haas (MBA), and Berkeley graduate studies in robotics and controls (Go Bears!).
 
-## Open-source software
+---
 
-- [Latent Trace Toolkit](https://github.com/latentrace/toolkit) — Investigative research skills, public-records catalogues, agent guardrails, and evidence-management tools for journalists, nonprofits, and independent researchers. Supports Claude, Codex, Gemini, and other compatible assistants.
-- [Silent Whisper](https://github.com/m-j-mcg/owsm-stt) — Private, GPU-accelerated speech-to-text for Windows using ESPnet's Open Whisper-Style Model. Local inference, system-wide dictation, and no transcription API or subscription.
-
-## Background
-
-Before Microsoft, I led generative AI solutions and AI product development at JPMorgan Chase. I shipped the multi-agent framework that seeded the bank's central AI SDK, reducing development setup time by 75%, and an enterprise search product that reduced research time from 15 minutes to 30 seconds.
-
-I spent nine years as an Army officer, ultimately commanding a 60-person Special Forces intelligence detachment advancing missions across more than 20 countries. We accelerated collection and targeting throughput by redesigning intelligence fusion workflows, reducing decision cycle time from five days to five hours.
-
-I also worked in product growth at Amplitude and early-stage venture capital at Moonshots Capital.
-
-I studied human geography and computer science at West Point, earned my MBA at UC Berkeley Haas, and pursued graduate studies in robotics and controls engineering at Berkeley (Go Bears!).
-
-## Technical interests
-
-Agent orchestration, context engineering, knowledge graphs, entity resolution, information retrieval, geospatial intelligence, data provenance, local inference, and human-computer interaction.
-
-## Outside work
-
-Scuba diving, music, and getting off-grid with the dogs.
-
-## Contact
-
-Connect with me on [LinkedIn](https://www.linkedin.com/in/mjmcgoffin/). For investigative research and collaboration, visit [Latent Trace](https://latentrace.org/).
+Off the clock: scuba diving, music, and getting off-grid with the dogs.
