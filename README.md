@@ -4,7 +4,7 @@ I'm Matt. I lead enterprise strategy, build software, and turn emerging technolo
 
 Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://latentrace.org/). Previously, I built AI systems on Wall Street and led forward-deployed intelligence teams in Army special operations.
 
-[LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Open-source toolkit](https://github.com/latentrace/toolkit) · [Public records skill (skills.sh)](https://www.skills.sh/latentrace/follow-the-money/find-public-records)
+[LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [OSINT toolkit](https://github.com/latentrace/toolkit) · [Public records skill (skills.sh)](https://www.skills.sh/latentrace/follow-the-money/find-public-records)
 
 ## Now
 
