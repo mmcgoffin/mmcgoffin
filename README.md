@@ -23,7 +23,7 @@ Previously, I built AI systems on Wall Street and led forward-deployed intellige
 - **JPMorgan Chase.** Led generative AI product and engineering. Shipped the multi-agent framework that laid the foundation for the bank's AI SDK, reducing agent setup time by 75%, and enterprise search that cut research from 15 minutes to 30 seconds.
 - **U.S. Army.** Nine years as an officer. Led a 60-person special operations intelligence organization spanning 20+ countries. Rebuilt its intelligence fusion capability, compressing decision cycles from five days to five hours.
 - **Earlier.** Product growth at Amplitude and early-stage venture capital at Moonshots Capital.
-- **Education.** West Point (human geography and computer science), UC Berkeley Haas (MBA), and graduate coursework in robotics and controls at Berkeley. Go Bears.
+- **Education.** West Point (human geography and computer science), UC Berkeley Haas (MBA), and graduate coursework in robotics, controls, and design engineering at Berkeley. Go Bears.
 
 ---
 
