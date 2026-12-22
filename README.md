@@ -1,6 +1,6 @@
 # Hello
 
-I'm Matt. I lead enterprise strategy, and my whole career has been forward-deployed. Across finance, defense, and journalism, I've built AI systems that help teams decide faster and act on evidence.
+I'm Matt. I lead enterprise strategy, and my whole career has been forward-deployed. Across finance, defense, and journalism, I've turned emerging technology into operational capability that helps teams decide faster and act on evidence.
 
 Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://latentrace.org/). 
 
