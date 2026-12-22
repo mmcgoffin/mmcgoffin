@@ -1,6 +1,6 @@
 # Hello
 
-I'm Matt. I lead enterprise strategy and ship code. Across finance, defense, and journalism, I build AI systems that help teams decide faster and act on evidence.
+I'm Matt. I lead enterprise strategy, build software, and turn emerging technology into operational capability.
 
 Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://latentrace.org/). 
 
@@ -11,7 +11,7 @@ Previously, I built AI systems on Wall Street and led forward-deployed intellige
 ## Now
 
 - **Microsoft.** Lead AI, data, cloud, and security strategy across nine major U.S. insurers. Develop forward-deployed engineering engagements that bring enterprise AI into production, and build reusable agent tools.
-- **Latent Trace.** Founded a nonprofit that builds investigative technology for national and regional newsrooms. We connect public records across languages and jurisdictions, using deterministic software, knowledge graphs, entity resolution, and AI agents. Every consequential claim links to its source. Between August and November 2026, we shared 25 evidence packages with partner newsrooms. We publish our [methods](https://latentrace.org/operating-model), [audits](https://latentrace.org/ledger), and software openly.
+- **Latent Trace.** Founded a nonprofit that builds investigative technology for national and regional newsrooms. We connect public records across languages and jurisdictions, using deterministic software, knowledge graphs, entity resolution, and AI agents. Every claim traces back to evidence. Between August and November 2026, we shared 25 evidence packages with partner newsrooms. We publish our [methods](https://latentrace.org/operating-model), [audits](https://latentrace.org/ledger), and software openly.
 
 ## Open source
 
