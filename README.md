@@ -1,12 +1,12 @@
 # Hello
 
-I'm Matt. I lead enterprise strategy, build software, and turn emerging technology into operational capability.
+I'm Matt. I lead enterprise strategy, and my whole career has been forward-deployed. Across finance, defense, and journalism, I've turned emerging technology into operational capability that helps teams decide faster and act on evidence.
 
 Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://latentrace.org/). 
 
 Previously, I built AI systems on Wall Street and led forward-deployed intelligence teams in Army special operations.
 
-[LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Open source toolkit](https://github.com/latentrace/toolkit) · [Public records skill (skills.sh)](https://www.skills.sh/latentrace/follow-the-money/find-public-records)
+[LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Open source toolkit](https://github.com/latentrace/financial-osint) · [Public records skill (skills.sh)](https://www.skills.sh/latentrace/follow-the-money/find-public-records)
 
 ## Now
 
@@ -15,7 +15,7 @@ Previously, I built AI systems on Wall Street and led forward-deployed intellige
 
 ## Open source
 
-- **[Latent Trace Toolkit](https://github.com/latentrace/toolkit).** An open-source investigative toolkit with 200+ public-record sources, reusable research skills, agent guardrails, and tools for FollowTheMoney graphs. Built for Claude Code, Codex, and Google Antigravity.
+- **[Latent Trace Toolkit](https://github.com/latentrace/financial-osint).** An open-source investigative toolkit with 200+ public-record sources, reusable research skills, agent guardrails, and tools for FollowTheMoney graphs. Built for Claude Code, Codex, and Google Antigravity.
 - **[Silent Whisper](https://github.com/m-j-mcg/owsm-stt).** GPU-accelerated, system-wide dictation for Windows, built on ESPnet's Open Whisper-Style Model. Runs entirely on-device. No cloud APIs or subscriptions, and no data leaves your machine.
 
 ## Previously
