@@ -6,7 +6,7 @@ I lead enterprise AI strategy, and my entire career has been forward-deployed. A
 
 Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://latentrace.org/). 
 
-Previously, I built AI systems on Wall Street and led forward-deployed intelligence teams in Army special operations.
+Previously, I built AI systems on Wall Street and led forward-deployed reconnaissance and intelligence teams in Army special operations.
 
 [LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Open source toolkit](https://github.com/latentrace/financial-osint) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=financial-osint)
 
