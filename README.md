@@ -13,7 +13,7 @@ Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://la
 
 ## Open source
 
-- **[Latent Trace Toolkit](https://github.com/latentrace/financial-osint).** An open-source investigative toolkit with 200+ public-record sources, reusable research skills, agent guardrails, and tools for FollowTheMoney graphs. Built for Claude Code, Codex, and Google Antigravity.
+- **[Latent Trace Toolkit](https://github.com/latentrace/financial-osint).** The open-source investigative toolkit with 200+ public-record sources, reusable research skills, agent guardrails, and tools for FollowTheMoney graphs. Built for Claude Code, Codex, and Google Antigravity.
 - **[Silent Whisper](https://github.com/m-j-mcg/owsm-stt).** GPU-accelerated, system-wide dictation for Windows, built on ESPnet's Open Whisper-Style Model. Runs entirely on-device. No cloud APIs or subscriptions, and no data leaves your machine.
 
 ## Previously
