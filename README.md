@@ -1,8 +1,6 @@
-# Hello
+# Hello, I’m Matt.
 
-I'm Matt. 
-
-I lead AI strategy and build technology that expands what people and institutions are capable of.
+I lead AI strategy and build systems that translate advances in machine intelligence into greater human agency.
 
 Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://latentrace.org/). Previously, I built AI systems on Wall Street and led forward-deployed intelligence teams in Army Special Operations.
 
