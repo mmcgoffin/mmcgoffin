@@ -2,11 +2,9 @@
 
 I'm Matt. 
 
-I lead enterprise AI strategy and deployment. Across finance, national security, and journalism, I’ve turned emerging technology into operational capabilities that enable organizations to act on robust evidence.
+I lead AI strategy and build technology that expands what people and institutions are capable of.
 
-Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://latentrace.org/). 
-
-Previously, I built AI systems on Wall Street and led forward deployed intelligence teams in Army special operations.
+Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://latentrace.org/). Previously, I built AI systems on Wall Street and led forward-deployed intelligence teams in Army Special Operations.
 
 [LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Open source toolkit](https://github.com/latentrace/financial-osint) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=financial-osint)
 
