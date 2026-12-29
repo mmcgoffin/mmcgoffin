@@ -8,7 +8,7 @@ Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://la
 
 ## Now
 
-- **Microsoft.** Lead AI, data, cloud, and security strategy across nine major U.S. insurers. Develop forward-deployed engineering engagements that bring enterprise AI into production, and build reusable agent tools. Led one engagement to a paid production proposal in eight weeks, and grew the share of customer-initiated meetings from 5% to 88%.
+- **Microsoft.** Lead AI, data, cloud, and security strategy across nine major U.S. insurers. Develop forward-deployed engineering engagements that bring enterprise AI into production, and build reusable agent tools. Led one engagement to a paid production proposal in eight weeks, and grew the share of customer-initiated meetings at one insurer from 5% to 88%.
 - **Latent Trace.** Founded a nonprofit that builds investigative technology for national and regional newsrooms. We connect public records across languages and jurisdictions, using deterministic software, knowledge graphs, entity resolution, and AI agents. Every claim traces back to evidence. Between August and November 2026, we shared 25 evidence packages with partner newsrooms. We publish our [methods](https://latentrace.org/operating-model), [audits](https://latentrace.org/ledger), and software openly.
 
 ## Open source
