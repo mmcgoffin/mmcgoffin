@@ -4,7 +4,7 @@ I lead enterprise AI strategy and build systems that translate advances in machi
 
 Today, I'm a Field CTO at Microsoft and the founder of [Latent Trace](https://latentrace.org/). Previously, I built AI systems on Wall Street and led forward-deployed intelligence teams in Army Special Operations.
 
-[LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Open source toolkit](https://github.com/latentrace/financial-osint) · [GitHub MCP Registry](https://github.com/mcp/org.latentrace/financial-osint) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=financial-osint)
+[LinkedIn](https://www.linkedin.com/in/mjmcgoffin/) · [Open source toolkit](https://github.com/latentrace/financial-osint) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=financial-osint) · [GitHub MCP Registry](https://github.com/mcp/org.latentrace/financial-osint)
 
 ## Now
 
